@@ -1,1 +1,6 @@
-Welcome to the Citi_Bike wiki!
+# Citi Bike Statistics in 2018
+*Citi Bike in New York City* is a page which visualises Citi Bike ridership data from 2018. The dashboards contain information about the demographics of Citi Bike users, the number of trips on any given day, and the traffic flow in different Citi Bike stations in the Big Apple. There were a few pre-requisites in building the page, as described in the Getting Started section.
+
+## Getting Started
+1. Download the relevant CSV files from the [Citi Bike System Data website](https://www.citibikenyc.com/system-data). In this case, the files for ridership from January to December 2018 were dowloaded. Note that the file sizes for 2018 data are bigger than 100 MB and they contain more than 17.5 million rows. Hence, loading the files for processing could be S-L-O-W.
+1. Install Tableau. It is a visualisation tool that creates interactive graphs, tables, maps, and dashboards using data stored in relational databases (like SQL), PDFs, or in spreadsheets; or those presented as JSON or text. There are two versions that can be downloaded: [Tableau Public](https://public.tableau.com/en-us/s/download) (free) and [Tableau Desktop](https://www.tableau.com/products/desktop/download) (14-day trial). There are feature differences between the two types of Tableau software and it is up to the user to choose which Tableau software to use.
