@@ -1,4 +1,3 @@
-# Citi Bike Statistics in 2018
 *Citi Bike in New York City* is a page which visualises Citi Bike ridership data from 2018. The dashboards contain information about the demographics of Citi Bike users, the number of trips on any given day, and the traffic flow in different Citi Bike stations in the Big Apple. There were a few pre-requisites in building the page, as described in the Getting Started section.
 
 ## Getting Started
